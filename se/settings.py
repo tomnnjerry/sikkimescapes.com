@@ -70,8 +70,8 @@ SITE = {
     "name": "Sikkim Escapes",
     "url": "https://sikkimescapes.com",
     "email": os.environ.get("SE_EMAIL", "hello@sikkimescapes.com"),
-    "phone": os.environ.get("SE_PHONE", "+91 99546 34102"),
-    "whatsapp": os.environ.get("SE_WHATSAPP", "919954634102"),  # digits with country code, e.g. 919800000000
+    "phone": os.environ.get("SE_PHONE", "+91 86092 80901"),
+    "whatsapp": os.environ.get("SE_WHATSAPP", "918609280901"),  # digits with country code, e.g. 919800000000
     "address": os.environ.get("SE_ADDRESS", "Gangtok, Sikkim, India"),
     "byline": "Sikkim Escapes Desk",
 }

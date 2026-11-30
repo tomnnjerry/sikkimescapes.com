@@ -97,7 +97,7 @@ POLICIES["payments"] = {
             "Prices in quotes include GST at the applicable rate, shown separately on your invoice. Tax Collected at Source (TCS) may apply to some packages under Indian tax law; we show it on the invoice where it does. [Confirm with your accountant.]",
         ]),
         ("Keeping payments safe", [
-            "Our bank details are only ever sent on a signed PDF invoice from hello@sikkimescapes.com. If you receive bank details from any other address, or a message asking you to pay a different account, call us on +91 99546 34102 before paying. We never ask for card numbers, OTPs or passwords.",
+            "Our bank details are only ever sent on a signed PDF invoice from hello@sikkimescapes.com. If you receive bank details from any other address, or a message asking you to pay a different account, call us on +91 86092 80901 before paying. We never ask for card numbers, OTPs or passwords.",
         ]),
     ],
 }
@@ -186,7 +186,7 @@ POLICIES["accessibility"] = {
             "Many monasteries and viewpoints in Sikkim have steep steps and uneven ground. Tell us about mobility, sight, hearing or other needs and we will check hotels, vehicles and sites for you before you book.",
         ]),
         ("Contact", [
-            "Write to hello@sikkimescapes.com or call +91 99546 34102.",
+            "Write to hello@sikkimescapes.com or call +91 86092 80901.",
         ]),
     ],
 }
